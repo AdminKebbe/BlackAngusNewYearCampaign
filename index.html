@@ -52,6 +52,7 @@ a{color:var(--acc)}
 .mo h3{margin:0 0 4px;font-size:17px}.mo p{margin:0;font-size:13.5px}
 .arts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:10px 0}.ar{background:var(--card);border:1px solid var(--line)}.ph{aspect-ratio:9/16;display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--card) 0 14px,var(--line) 14px 15px)}.ph span{font:600 11px Inter,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);background:var(--card);padding:4px 10px;border:1px solid var(--line)}.ar>div:last-child{padding:12px 14px}.ar h3{margin:0 0 4px;font-size:17px}.ar p{margin:0;font-size:13.5px}
 .refs{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin:10px 0}.refs figure{margin:0;background:var(--card);border:1px solid var(--line)}.refs img,.refs video{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#0b0614}.refs.v img,.refs.v video{aspect-ratio:9/16}.refs figcaption{padding:8px 10px;font-size:12.5px;color:var(--muted)}
+.songs{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.song{padding:0;border-left:0;border-top:4px solid var(--pink)}.song h3,.song p{padding:0 16px}.song h3{margin:12px 0 4px}.song p:last-child{padding-bottom:14px;margin-top:6px}.yt{position:relative;aspect-ratio:16/9;background:#000}.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .steps{counter-reset:s;list-style:none;padding:0}
 .steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:12px;background:var(--card);border:1px solid var(--line);padding:12px 14px;margin:0 0 8px}
 .steps li:before{content:counter(s);font:400 32px/1 'Bebas Neue',sans-serif;color:var(--acc);text-align:center}
@@ -106,9 +107,9 @@ footer{margin-top:40px;font:600 12px Inter,sans-serif;letter-spacing:2px;text-tr
 <h3>Reference videos</h3>
 <div class="refs v"><figure><video src="refs/teaser.mp4" poster="refs/teaser-poster.jpg" controls loop playsinline muted preload="none"></video><figcaption>Teaser: 80s party flyer animation</figcaption></figure><figure><video src="refs/teaser-1.mp4" poster="refs/teaser-1-poster.jpg" controls loop playsinline muted preload="none"></video><figcaption>Teaser 1: retro TV static</figcaption></figure><figure><video src="refs/teaser-2.mp4" poster="refs/teaser-2-poster.jpg" controls loop playsinline muted preload="none"></video><figcaption>Teaser 2: cassette player close-ups</figcaption></figure></div>
 <h3>Music</h3>
-<div class="mood">
-<div class="mo"><h3>Tears for Fears · Everybody Wants to Rule the World</h3><p>Song to use for the campaign.</p></div>
-<div class="mo"><h3>Laura Branigan · Self Control</h3><p>Short reel of the steak on the grill, in 80s colours.</p></div>
+<div class="mood songs">
+<div class="mo song"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/aGCdLKXNF3w" title="Tears for Fears · Everybody Wants to Rule the World" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div><h3>Tears for Fears · Everybody Wants to Rule the World</h3><p>Song to use for the campaign.</p><p><a href="https://www.youtube.com/watch?v=aGCdLKXNF3w">Open on YouTube</a></p></div>
+<div class="mo song"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/RP0_8J7uxhs" title="Laura Branigan · Self Control" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div><h3>Laura Branigan · Self Control</h3><p>Short reel of the steak on the grill, in 80s colours.</p><p><a href="https://www.youtube.com/watch?v=RP0_8J7uxhs">Open on YouTube</a></p></div>
 </div>
 
 <h2 id="shoot">Shoot days</h2>
