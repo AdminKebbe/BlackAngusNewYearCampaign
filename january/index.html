@@ -42,12 +42,13 @@ td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
 .count span{font:600 13px Inter,sans-serif;padding:6px 12px;background:var(--card);border:1px solid var(--line)}.count span.over{background:#f6d8cf;border-color:var(--acc);color:var(--acc)}
 .send{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:8px 0}.send button{font:600 14px Inter,sans-serif;padding:10px 18px;background:var(--ink);color:#f6efe2;border:0;cursor:pointer}
 #msg{font-size:13px;color:var(--muted)}#out{width:100%;font:13px/1.5 Inter,sans-serif;padding:10px;border:1px solid var(--line);background:var(--card);display:none}
-.selbar{position:sticky;top:0;z-index:9;display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}
+.selbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}
 .selbar span{font:600 13px Inter,sans-serif;padding:6px 11px;background:var(--card);border:1px solid var(--line)}.selbar span.full{background:#f3dfb4}
 .selbar button{font:600 13px Inter,sans-serif;padding:8px 14px;background:var(--ink);color:#f6efe2;border:0;cursor:pointer}
 .selbar #msg{background:none;border:0;color:var(--muted);font-weight:400}
 .tk{display:flex;gap:14px;margin:8px 0 6px}.tk label{display:flex;gap:6px;align-items:center;font:600 13px Inter,sans-serif;color:var(--ink);cursor:pointer}
 .tk input,.pick input{width:18px;height:18px;accent-color:var(--acc)}.tk input:disabled+*{opacity:.5}
+.inc{background:#cfe3c8;color:#1d1a17}.ext{background:var(--line);color:#1d1a17}
 footer{margin-top:40px;font:600 12px Inter,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
 @media (max-width:600px){h2{font-size:22px}.arts{grid-template-columns:1fr 1fr;gap:8px}.ar h3{font-size:15px}nav{flex-wrap:nowrap;overflow-x:auto;margin:16px -20px 0;padding:0 20px 6px}nav a{flex:none}}
 </style></head><body>
@@ -58,9 +59,7 @@ footer{margin-top:40px;font:600 12px Inter,sans-serif;letter-spacing:2px;text-tr
 <small>Black Angus Amwaj · 1 January – February 2027 · prepared by Kebbe Media</small>
 </div></header>
 <div class="wrap">
-<nav><a href="#overview">Overview</a><a href="#request">Your request</a><a href="#suggested">Suggested deliverables</a><a href="#choose">How to choose</a><a href="#themed">Themed Days</a><a href="#mixology">Become a Mixologist</a><a href="#cotw">Cocktail of the Week</a><a href="#brunch">The Spirit of Brunch</a><a href="#ramadan">Ramadan timing</a><a href="#needs">Needed</a></nav>
-<div class="selbar" id="selbar"><span id="cf">0 / 4 flyers</span><span id="cm">0 / 4 motions</span><span id="cv">0 / 3 videos</span><button type="button" id="copy">Copy my selection</button><span id="msg"></span></div>
-<textarea id="out" readonly rows="6" aria-label="Your selection"></textarea>
+<nav><a href="#overview">Overview</a><a href="#request">Your request</a><a href="#suggested">Suggested deliverables</a><a href="#mixology">Become a Mixologist</a><a href="#cotw">Cocktail of the Week</a><a href="#brunch">The Spirit of Brunch</a><a href="#themed">Themed Days</a><a href="#ramadan">Ramadan timing</a><a href="#needs">Needed</a></nav>
 
 
 <h2 id="overview">Campaign overview</h2>
@@ -98,27 +97,12 @@ footer{margin-top:40px;font:600 12px Inter,sans-serif;letter-spacing:2px;text-tr
 </tbody></table></div>
 <p><b>Outside the scope of work</b> (can be quoted separately): individual Themed Days flyers and motions for each night, the Themed Days carousel, extra motion versions, cocktail tent card artwork, and printing.</p>
 
-<h2 id="choose">How to choose</h2>
-<p>Tick <b>Flyer</b> and/or <b>Motion</b> under each design you would like. Videos are already planned below. The package allows up to <b>4 flyers</b>, <b>4 motions</b> and <b>3 videos</b>. Then press <b>Copy my selection</b> and send it to Kebbe Media. Delivery dates are to be confirmed.</p>
-<div class="pg"><h3>Videos</h3>
-<label class="pick"><input type="checkbox" data-k="v" value="Video: Become a Mixologist promo" checked disabled><span>Become a Mixologist promo video <em>(done)</em></span></label>
-<label class="pick"><input type="checkbox" data-k="v" value="Video: Theme night coverage (one night)" checked disabled><span>Theme night coverage and video <em>(included)</em></span></label>
-<label class="pick"><input type="checkbox" data-k="v" value="Video: Brunch coverage (one Friday)" checked disabled><span>Brunch coverage and video <em>(included)</em></span></label>
-</div>
+<h2 id="mixology">1 · Become a Mixologist</h2>
+<p>Artwork 1 and Video 1. Learn the art of making cocktails · BD15/per person · Friday, 1 January · 1 - 3pm. Flyer and promo video to be shared today.</p>
+<div class="arts one"><div class="ar"><img src="art/mixologist-final.jpg" alt="Become a Mixologist flyer" loading="lazy"><div><h3>Become a Mixologist flyer</h3><p>Friday, 1 January · 1 - 3pm</p><p><span class="st inc">Done</span></p></div></div></div>
 
-<h2 id="themed">Themed Days</h2>
-<h3>Main flyer · weekly schedule</h3>
-<div class="arts one"><div class="ar"><img src="team/art/themed-main.jpg" alt="Themed Days main flyer" loading="lazy"><div><h3>Themed Days main flyer</h3><p>All seven nights</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: Themed Days main flyer"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: Themed Days programme flyer" checked disabled> Motion</label></div><p><span class="st appr">For approval</span></p></div></div></div>
-<h3>Carousel · 8 slides</h3>
-<div class="arts"><div class="ar"><img src="team/art/themed-00.jpg" alt="Cover" loading="lazy"><div><h3>Cover</h3><p>Slide 1 of 8</p><p><span class="st appr">For approval</span></p></div></div><div class="ar"><img src="team/art/themed-01.jpg" alt="Sunday · Ladies Night" loading="lazy"><div><h3>Sunday · Ladies Night</h3><p>Slide 2 of 8</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: Sunday · Ladies Night"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: Sunday · Ladies Night"> Motion</label></div><p><span class="st appr">For approval</span></p></div></div><div class="ar"><img src="team/art/themed-02.jpg" alt="Monday · Blue's Night" loading="lazy"><div><h3>Monday · Blue's Night</h3><p>Slide 3 of 8</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: Monday · Blue&#x27;s Night"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: Monday · Blue&#x27;s Night"> Motion</label></div><p><span class="st appr">For approval</span></p></div></div><div class="ar"><img src="team/art/themed-03.jpg" alt="Tuesday · The Girl's Club" loading="lazy"><div><h3>Tuesday · The Girl's Club</h3><p>Slide 4 of 8</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: Tuesday · The Girl&#x27;s Club"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: Tuesday · The Girl&#x27;s Club"> Motion</label></div><p><span class="st appr">For approval</span></p></div></div><div class="ar"><img src="team/art/themed-04.jpg" alt="Wednesday · Wing's Night" loading="lazy"><div><h3>Wednesday · Wing's Night</h3><p>Slide 5 of 8</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: Wednesday · Wing&#x27;s Night"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: Wednesday · Wing&#x27;s Night"> Motion</label></div><p><span class="st appr">For approval</span></p></div></div><div class="ar"><img src="team/art/themed-05.jpg" alt="Thursday · Sunset Social" loading="lazy"><div><h3>Thursday · Sunset Social</h3><p>Slide 6 of 8</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: Thursday · Sunset Social"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: Thursday · Sunset Social"> Motion</label></div><p><span class="st appr">For approval</span></p></div></div><div class="ar"><img src="team/art/themed-06.jpg" alt="Friday · The Spirit of Brunch" loading="lazy"><div><h3>Friday · The Spirit of Brunch</h3><p>Slide 7 of 8</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: Friday · The Spirit of Brunch"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: Friday · The Spirit of Brunch"> Motion</label></div><p><span class="st appr">For approval</span></p></div></div><div class="ar"><img src="team/art/themed-07.jpg" alt="Saturday · Saturday Family Social" loading="lazy"><div><h3>Saturday · Saturday Family Social</h3><p>Slide 8 of 8</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: Saturday · Saturday Family Social"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: Saturday · Saturday Family Social"> Motion</label></div><p><span class="st appr">For approval</span></p></div></div></div>
-<p>Motion version to follow.</p>
-
-<h2 id="mixology">Become a Mixologist</h2>
-<p>Learn the art of making cocktails · BD15/per person · Friday, 1 January · 1 - 3pm. Flyer and promo video to be shared today.</p>
-<div class="arts one"><div class="ar"><img src="art/mixologist-final.jpg" alt="Become a Mixologist flyer" loading="lazy"><div><h3>Become a Mixologist</h3><p>Friday, 1 January · 1 - 3pm</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: Become a Mixologist" checked disabled> Flyer <em>(done)</em></label><label><input type="checkbox" data-k="m" value="Motion: Become a Mixologist"> Motion</label></div><p><span class="st appr">Done</span></p></div></div></div>
-
-<h2 id="cotw">Cocktail of the Week</h2>
-<p>One featured cocktail each week, delivered as <b>one main flyer with all the cocktails</b> and <b>one carousel</b>. Eggnog (24–30 December) is already done.</p>
+<h2 id="cotw">2 · Cocktail of the Week</h2>
+<p>Artwork 2 (main flyer) and Artwork 3 (carousel). Eggnog (24–30 December) is already done.</p>
 <div class="scroll"><table>
 <thead><tr><th>Week</th><th>Cocktail</th><th>Price</th></tr></thead>
 <tbody>
@@ -129,21 +113,25 @@ footer{margin-top:40px;font:600 12px Inter,sans-serif;letter-spacing:2px;text-tr
 <tr><td>29 Jan – 4 Feb</td><td>Brandy Alexander</td><td>BD 3.2</td></tr>
 <tr><td>5 – 9 Feb</td><td>Pisco Sour</td><td>BD 3.9</td></tr>
 </tbody></table></div>
-<h3>Main flyer · all drinks</h3>
-<div class="arts one"><div class="ar"><img src="team/art/cotw-main.jpg" alt="Cocktail of the Week main flyer" loading="lazy"><div><h3>Cocktail of the Week main flyer</h3><p>All six cocktails, dates and prices</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: Cocktail of the Week main flyer (all drinks)" checked disabled> Flyer <em>(included)</em></label></div><p><span class="st appr">For approval</span></p></div></div></div>
-<h3>Carousel · 7 slides</h3>
-<div class="arts"><div class="ar"><img src="team/art/cotw-00.jpg" alt="Cover" loading="lazy"><div><h3>Cover</h3><p>Slide 1 of 7</p><div class="tk"><label><input type="checkbox" data-k="f" value="Carousel: Cocktail of the Week (7 slides)" checked disabled> Carousel <em>(included)</em></label></div><p><span class="st appr">For approval</span></p></div></div><div class="ar"><img src="team/art/cotw-01.jpg" alt="Bloody Mary" loading="lazy"><div><h3>Bloody Mary</h3><p>Slide 2 of 7</p><p><span class="st appr">For approval</span></p></div></div><div class="ar"><img src="team/art/cotw-02.jpg" alt="Hot Toddy" loading="lazy"><div><h3>Hot Toddy</h3><p>Slide 3 of 7</p><p><span class="st appr">For approval</span></p></div></div><div class="ar"><img src="team/art/cotw-03.jpg" alt="Hot Buttered Rum" loading="lazy"><div><h3>Hot Buttered Rum</h3><p>Slide 4 of 7</p><p><span class="st appr">For approval</span></p></div></div><div class="ar"><img src="team/art/cotw-04.jpg" alt="Irish Coffee" loading="lazy"><div><h3>Irish Coffee</h3><p>Slide 5 of 7</p><p><span class="st appr">For approval</span></p></div></div><div class="ar"><img src="team/art/cotw-05.jpg" alt="Brandy Alexander" loading="lazy"><div><h3>Brandy Alexander</h3><p>Slide 6 of 7</p><p><span class="st appr">For approval</span></p></div></div><div class="ar"><img src="team/art/cotw-06.jpg" alt="Pisco Sour" loading="lazy"><div><h3>Pisco Sour</h3><p>Slide 7 of 7</p><p><span class="st appr">For approval</span></p></div></div></div>
+<h3>Artwork 2 · Main flyer, all cocktails</h3>
+<div class="arts one"><div class="ar"><img src="team/art/cotw-main.jpg" alt="Cocktail of the Week main flyer" loading="lazy"><div><h3>Cocktail of the Week main flyer</h3><p>All six cocktails, dates and prices</p><p><span class="st inc">Included</span></p></div></div></div>
+<h3>Artwork 3 · Carousel, 7 slides</h3>
+<div class="arts"><div class="ar"><img src="team/art/cotw-00.jpg" alt="Cover" loading="lazy"><div><h3>Cover</h3><p>Slide 1 of 7</p><p><span class="st inc">Included</span></p></div></div><div class="ar"><img src="team/art/cotw-01.jpg" alt="Bloody Mary" loading="lazy"><div><h3>Bloody Mary</h3><p>Slide 2 of 7</p><p><span class="st inc">Included</span></p></div></div><div class="ar"><img src="team/art/cotw-02.jpg" alt="Hot Toddy" loading="lazy"><div><h3>Hot Toddy</h3><p>Slide 3 of 7</p><p><span class="st inc">Included</span></p></div></div><div class="ar"><img src="team/art/cotw-03.jpg" alt="Hot Buttered Rum" loading="lazy"><div><h3>Hot Buttered Rum</h3><p>Slide 4 of 7</p><p><span class="st inc">Included</span></p></div></div><div class="ar"><img src="team/art/cotw-04.jpg" alt="Irish Coffee" loading="lazy"><div><h3>Irish Coffee</h3><p>Slide 5 of 7</p><p><span class="st inc">Included</span></p></div></div><div class="ar"><img src="team/art/cotw-05.jpg" alt="Brandy Alexander" loading="lazy"><div><h3>Brandy Alexander</h3><p>Slide 6 of 7</p><p><span class="st inc">Included</span></p></div></div><div class="ar"><img src="team/art/cotw-06.jpg" alt="Pisco Sour" loading="lazy"><div><h3>Pisco Sour</h3><p>Slide 7 of 7</p><p><span class="st inc">Included</span></p></div></div></div>
 
-<h2 id="brunch">The Spirit of Brunch</h2>
-<p>One flyer per Friday. Unlimited BBQ &amp; Selected Drinks BD25 · 1pm - 5pm · Mixology Sessions · Karaoke Live hosted by Anna · Powered by DJ Bill.</p>
-<div class="arts">
-<div class="ar"><img src="art/brunch-1.jpg" alt="White Out Brunch flyer" loading="lazy"><div><h3>1 Jan · White Out Brunch</h3><p>Vodka</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: 1 Jan · White Out Brunch"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: 1 Jan · White Out Brunch"> Motion</label></div><p><span class="st appr">For approval</span></p></div></div>
-<div class="ar"><img src="art/brunch-2.jpg" alt="Highland Gathering flyer" loading="lazy"><div><h3>8 Jan · Highland Gathering</h3><p>Scottish whisky</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: 8 Jan · Highland Gathering"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: 8 Jan · Highland Gathering"> Motion</label></div><p><span class="st appr">For approval</span></p></div></div>
-<div class="ar"><img src="art/brunch-3.jpg" alt="Rum and Rhythm flyer" loading="lazy"><div><h3>15 Jan · Rum &amp; Rhythm</h3><p>Rum</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: 15 Jan · Rum &amp; Rhythm"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: 15 Jan · Rum &amp; Rhythm"> Motion</label></div><p><span class="st appr">For approval</span></p></div></div>
-<div class="ar"><img src="art/brunch-4.jpg" alt="The Irish Social flyer" loading="lazy"><div><h3>22 Jan · The Irish Social</h3><p>Irish whiskey</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: 22 Jan · The Irish Social"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: 22 Jan · The Irish Social"> Motion</label></div><p><span class="st appr">For approval</span></p></div></div>
-<div class="ar"><img src="art/brunch-5.jpg" alt="The Grand Reserve flyer" loading="lazy"><div><h3>29 Jan · The Grand Reserve</h3><p>Brandy</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: 29 Jan · The Grand Reserve"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: 29 Jan · The Grand Reserve"> Motion</label></div><p><span class="st appr">For approval</span></p></div></div>
-<div class="ar"><img src="art/brunch-6.jpg" alt="Pisco Fiesta flyer" loading="lazy"><div><h3>5 Feb · Pisco Fiesta</h3><p>Pisco</p><div class="tk"><label><input type="checkbox" data-k="f" value="Flyer: 5 Feb · Pisco Fiesta"> Flyer</label><label><input type="checkbox" data-k="m" value="Motion: 5 Feb · Pisco Fiesta"> Motion</label></div><p><span class="st appr">For approval</span></p></div></div>
-</div>
+<h2 id="brunch">3 · The Spirit of Brunch</h2>
+<p>Artwork 4: one template, with the theme, spirit and date changed each Friday. Unlimited BBQ &amp; Selected Drinks BD25 · 1pm - 5pm · Mixology Sessions · Karaoke Live hosted by Anna · Powered by DJ Bill.</p>
+<div class="arts"><div class="ar"><img src="art/brunch-1.jpg" alt="1 Jan · White Out Brunch" loading="lazy"><div><h3>1 Jan · White Out Brunch</h3><p>Vodka</p><p><span class="st inc">Included</span></p></div></div><div class="ar"><img src="art/brunch-2.jpg" alt="8 Jan · Highland Gathering" loading="lazy"><div><h3>8 Jan · Highland Gathering</h3><p>Scottish whisky</p><p><span class="st inc">Included</span></p></div></div><div class="ar"><img src="art/brunch-3.jpg" alt="15 Jan · Rum &amp; Rhythm" loading="lazy"><div><h3>15 Jan · Rum &amp; Rhythm</h3><p>Rum</p><p><span class="st inc">Included</span></p></div></div><div class="ar"><img src="art/brunch-4.jpg" alt="22 Jan · The Irish Social" loading="lazy"><div><h3>22 Jan · The Irish Social</h3><p>Irish whiskey</p><p><span class="st inc">Included</span></p></div></div><div class="ar"><img src="art/brunch-5.jpg" alt="29 Jan · The Grand Reserve" loading="lazy"><div><h3>29 Jan · The Grand Reserve</h3><p>Brandy</p><p><span class="st inc">Included</span></p></div></div><div class="ar"><img src="art/brunch-6.jpg" alt="5 Feb · Pisco Fiesta" loading="lazy"><div><h3>5 Feb · Pisco Fiesta</h3><p>Pisco</p><p><span class="st inc">Included</span></p></div></div></div>
+<p>Video 3: one Spirit of Brunch Friday covered on the day, with the Cocktail of the Week drinks shot the same day.</p>
+
+<h2 id="themed">4 · Themed Days</h2>
+<p>Motion 1: the programme flyer, the weekly schedule of all seven nights, in motion. Video 2: one themed night covered on the day.</p>
+<h3>Motion 1 · Programme flyer</h3>
+<div class="arts one"><div class="ar"><img src="team/art/themed-main.jpg" alt="Themed Days programme flyer" loading="lazy"><div><h3>Themed Days programme flyer</h3><p>All seven nights · delivered in motion</p><p><span class="st inc">Included</span></p></div></div></div>
+<h3>Individual night flyers</h3>
+<p>Outside the scope of work. Tick any you would like added, and we will quote them separately.</p>
+<div class="arts"><div class="ar"><img src="team/art/themed-01.jpg" alt="Sunday · Ladies Night" loading="lazy"><div><h3>Sunday · Ladies Night</h3><p>Single-night flyer</p><div class="tk"><label><input type="checkbox" data-x value="Extra: Sunday · Ladies Night flyer"> Add as extra</label></div><p><span class="st ext">Extra · quoted separately</span></p></div></div><div class="ar"><img src="team/art/themed-02.jpg" alt="Monday · Blue&#x27;s Night" loading="lazy"><div><h3>Monday · Blue&#x27;s Night</h3><p>Single-night flyer</p><div class="tk"><label><input type="checkbox" data-x value="Extra: Monday · Blue&#x27;s Night flyer"> Add as extra</label></div><p><span class="st ext">Extra · quoted separately</span></p></div></div><div class="ar"><img src="team/art/themed-03.jpg" alt="Tuesday · The Girl&#x27;s Club" loading="lazy"><div><h3>Tuesday · The Girl&#x27;s Club</h3><p>Single-night flyer</p><div class="tk"><label><input type="checkbox" data-x value="Extra: Tuesday · The Girl&#x27;s Club flyer"> Add as extra</label></div><p><span class="st ext">Extra · quoted separately</span></p></div></div><div class="ar"><img src="team/art/themed-04.jpg" alt="Wednesday · Wing&#x27;s Night" loading="lazy"><div><h3>Wednesday · Wing&#x27;s Night</h3><p>Single-night flyer</p><div class="tk"><label><input type="checkbox" data-x value="Extra: Wednesday · Wing&#x27;s Night flyer"> Add as extra</label></div><p><span class="st ext">Extra · quoted separately</span></p></div></div><div class="ar"><img src="team/art/themed-05.jpg" alt="Thursday · Sunset Social" loading="lazy"><div><h3>Thursday · Sunset Social</h3><p>Single-night flyer</p><div class="tk"><label><input type="checkbox" data-x value="Extra: Thursday · Sunset Social flyer"> Add as extra</label></div><p><span class="st ext">Extra · quoted separately</span></p></div></div><div class="ar"><img src="team/art/themed-06.jpg" alt="Friday · The Spirit of Brunch" loading="lazy"><div><h3>Friday · The Spirit of Brunch</h3><p>Single-night flyer</p><div class="tk"><label><input type="checkbox" data-x value="Extra: Friday · The Spirit of Brunch flyer"> Add as extra</label></div><p><span class="st ext">Extra · quoted separately</span></p></div></div><div class="ar"><img src="team/art/themed-07.jpg" alt="Saturday · Saturday Family Social" loading="lazy"><div><h3>Saturday · Saturday Family Social</h3><p>Single-night flyer</p><div class="tk"><label><input type="checkbox" data-x value="Extra: Saturday · Saturday Family Social flyer"> Add as extra</label></div><p><span class="st ext">Extra · quoted separately</span></p></div></div></div>
+<div class="selbar"><span id="cx">0 extras ticked</span><button type="button" id="copy">Copy my extras</button><span id="msg"></span></div>
+<textarea id="out" readonly rows="6" aria-label="Your extras"></textarea>
 
 <h2 id="ramadan">Ramadan timing</h2>
 <div class="note"><p><b>Ramadan is expected to start around 8 February 2027</b> (subject to moon sighting). The Pisco Sour week (5 – 9 Feb) would run into it. Suggestion: end Cocktail of the Week on <b>7 February</b>, and present the 5 February Pisco Fiesta as the grand finale of the series.</p></div>
@@ -157,21 +145,13 @@ footer{margin-top:40px;font:600 12px Inter,sans-serif;letter-spacing:2px;text-tr
 <footer>Kebbe Media · Black Angus Amwaj January campaign</footer>
 </div><script>
 (function(){
-var bx=[].slice.call(document.querySelectorAll('input[data-k]')), MAX={f:4,m:4,v:3}, LBL={f:'flyers',m:'motions',v:'videos'};
-function n(k){return bx.filter(function(b){return b.checked&&b.dataset.k===k}).length}
-function upd(){
- ['f','m','v'].forEach(function(k){
-  var c=n(k), el=document.getElementById('c'+k); el.textContent=c+' / '+MAX[k]+' '+LBL[k]; el.className=c>=MAX[k]?'full':'';
-  bx.forEach(function(b){ if(b.dataset.k===k && !b.checked && !b.hasAttribute('data-lock')) b.disabled = c>=MAX[k]; });
- });
-}
-bx.forEach(function(b){ if(b.disabled) b.setAttribute('data-lock',''); b.addEventListener('change',upd)});
+var bx=[].slice.call(document.querySelectorAll('input[data-x]'));
+function upd(){var n=bx.filter(function(b){return b.checked}).length;document.getElementById('cx').textContent=n+(n===1?' extra':' extras')+' ticked';}
+bx.forEach(function(b){b.addEventListener('change',upd)});
 document.getElementById('copy').addEventListener('click',function(){
  var sel=bx.filter(function(b){return b.checked}).map(function(b){return '- '+b.value});
- var t='Black Angus Amwaj January selection:\n'+(sel.length?sel.join('\n'):'(nothing ticked)');
- var o=document.getElementById('out'), m=document.getElementById('msg'); o.value=t; o.style.display='block';
+ var t='Black Angus Amwaj January, extras requested:\n'+(sel.length?sel.join('\n'):'(none)');
+ var o=document.getElementById('out'),m=document.getElementById('msg');o.value=t;o.style.display='block';
  try{navigator.clipboard.writeText(t).then(function(){m.textContent='Copied. Paste it in WhatsApp or email to Kebbe Media.'},function(){o.select();m.textContent='Select the text below and copy it.'});}catch(e){o.select();m.textContent='Select the text below and copy it.'}
-});
-upd();
-})();
+});upd();})();
 </script></body></html>
