@@ -56,6 +56,17 @@ input.agree{width:20px;height:20px;accent-color:#2f7a3a}
 #outA{width:100%;font:13px/1.5 Inter,sans-serif;padding:10px;border:1px solid var(--line);background:var(--card);display:none}
 footer{margin-top:40px;font:600 12px Inter,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
 @media (max-width:600px){h2{font-size:22px}.arts{grid-template-columns:1fr 1fr;gap:8px}.ar h3{font-size:15px}nav{flex-wrap:nowrap;overflow-x:auto;margin:16px -20px 0;padding:0 20px 6px}nav a{flex:none}}
+
+.arts{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))!important;gap:16px!important}
+.arts.one{grid-template-columns:minmax(0,520px)!important}
+img.zoomable,.ar img,.strip img{cursor:zoom-in}
+#lb{position:fixed;inset:0;background:rgba(20,16,12,.92);z-index:99;display:none;overflow:auto;-webkit-overflow-scrolling:touch}
+#lb.on{display:block}
+#lb img{display:block;margin:0 auto;max-width:none;width:min(96vw,900px);height:auto;padding:56px 0 24px;cursor:zoom-in}
+#lb.big img{width:min(200vw,1800px);cursor:zoom-out}
+#lb .x{position:fixed;top:10px;right:12px;background:#fff;color:#222;border:0;border-radius:20px;padding:8px 14px;font:600 14px Inter,sans-serif;cursor:pointer}
+#lb .hint{position:fixed;top:14px;left:14px;color:#eee;font:13px Inter,sans-serif}
+@media (max-width:600px){.arts{grid-template-columns:1fr!important}}
 </style></head><body>
 <header class="hero"><div class="in">
 <img src="art/logo.png" alt="Black Angus Steak House Amwaj">
@@ -170,5 +181,19 @@ document.getElementById('copyA').addEventListener('click',function(){
 });
 document.getElementById('clearA').addEventListener('click',function(){bx.forEach(function(b){b.checked=false;b.disabled=false});save();upd();});
 load();upd();
+})();
+</script><div id="lb" role="dialog" aria-label="Flyer preview"><span class="hint">Tap the image to zoom</span><button class="x" type="button">Close ✕</button><img alt=""></div>
+<script>
+(function(){
+var lb=document.getElementById('lb'),im=lb.querySelector('img');
+document.addEventListener('click',function(e){
+ var t=e.target;
+ if(t.tagName==='IMG'&&!lb.contains(t)&&t.closest('.ar,.strip,.arts,.prev,figure,.card')){im.src=t.currentSrc||t.src;im.alt=t.alt;lb.classList.remove('big');lb.classList.add('on');document.body.style.overflow='hidden';}
+});
+im.addEventListener('click',function(e){e.stopPropagation();lb.classList.toggle('big');});
+function close(){lb.classList.remove('on','big');document.body.style.overflow='';}
+lb.querySelector('.x').addEventListener('click',close);
+lb.addEventListener('click',function(e){if(e.target===lb)close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 })();
 </script></body></html>

@@ -15,10 +15,21 @@ dl{display:grid;grid-template-columns:90px 1fr;gap:4px 12px;margin:12px 0}dt{fon
 .lbl{font:600 11px Inter;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin:12px 0 4px}
 ul{margin:0 0 8px;padding-left:20px}li{margin:3px 0}.note{background:#f6ecd6;padding:8px 12px;margin:10px 0;font-size:14px}
 .st{font:600 11px Inter;letter-spacing:1px;text-transform:uppercase;padding:4px 9px;white-space:nowrap}.drft{background:#f3dfb4}.todo{background:var(--line)}.done{background:#cfe3c8}
-.strip{display:flex;gap:10px;overflow-x:auto;padding:10px 0 4px}.strip figure{margin:0;flex:0 0 190px}.strip img{width:190px;height:auto;display:block;border:1px solid var(--line)}
+.strip{display:flex;gap:10px;overflow-x:auto;padding:10px 0 4px}.strip figure{margin:0;flex:0 0 300px}.strip img{width:300px;height:auto;display:block;border:1px solid var(--line)}
 figcaption{font-size:12px;color:var(--muted);margin-top:4px}
 table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}th{font:600 11px Inter;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}.scroll{overflow-x:auto}
 .sum td:last-child,.sum th:last-child{text-align:right}
+
+.arts{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))!important;gap:16px!important}
+.arts.one{grid-template-columns:minmax(0,520px)!important}
+img.zoomable,.ar img,.strip img{cursor:zoom-in}
+#lb{position:fixed;inset:0;background:rgba(20,16,12,.92);z-index:99;display:none;overflow:auto;-webkit-overflow-scrolling:touch}
+#lb.on{display:block}
+#lb img{display:block;margin:0 auto;max-width:none;width:min(96vw,900px);height:auto;padding:56px 0 24px;cursor:zoom-in}
+#lb.big img{width:min(200vw,1800px);cursor:zoom-out}
+#lb .x{position:fixed;top:10px;right:12px;background:#fff;color:#222;border:0;border-radius:20px;padding:8px 14px;font:600 14px Inter,sans-serif;cursor:pointer}
+#lb .hint{position:fixed;top:14px;left:14px;color:#eee;font:13px Inter,sans-serif}
+@media (max-width:600px){.arts{grid-template-columns:1fr!important}}
 </style></head><body>
 <header><div class="in"><h1>Black Angus Amwaj · January flyers</h1><p>Kebbe Media team brief · every piece, its copy, format, visual and due date</p></div></header>
 <div class="wrap">
@@ -50,4 +61,18 @@ table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}th,td{text
 <p class="lbl">Copy (use exactly)</p><ul><li>Ladies Night · Every Sunday · 8pm - 12am · Powered by DJ Bill · Karaoke with Anna</li><li>Blue&#x27;s Night · Every Monday · 8pm - 12 am · Music by “Rod Blues”</li><li>The Girl&#x27;s Club · Complimentary Sharing Platter for Ladies Groups of 4+ · Every Tuesday · 8pm - 12am · Powered by DJ Bill</li><li>Wing&#x27;s Night · Unlimited Wings &amp; Selected Beverages BD17 · Every Wednesday · 8pm - 11pm</li><li>Sunset Social · Sunset Drinks &amp; Happy Hour · Complimentary Sharing Platter for Groups of 4+ · Every Thursday · 5pm - 8pm · Music by Guitarist Isa</li><li>The Spirit of Brunch · Unlimited BBQ &amp; Selected Drinks BD25 · Mixology Sessions: Shake, Stir &amp; Master the Art of Cocktails. · Karaoke Live: Hosted by Anna · Powered by DJ Bill · Every Friday · 1pm - 5pm</li><li>Saturday Family Social · Kid’s Movie Corner, Family Games and Competitions · Kids-eat Special Offers · Every Saturday · 1pm - 5pm</li><li>Book your table +973 3816 8783 (client to confirm)</li></ul><div class="strip"><figure><img src="art/themed-main.jpg" alt="Main flyer" loading="lazy"><figcaption>Main flyer</figcaption></figure></div></section><section class="job"><div class="head"><h3>Motion flyers</h3><span class="st todo">To do</span></div>
 <dl><dt>Format</dt><dd>Reel / story 1080 × 1920 · 8–12 s · no music</dd><dt>Target</dt><dd>Sat 2 Jan</dd><dt>Visual</dt><dd>Animate the drawings and type of the static pieces: day name in first, then details, time and booking line.</dd></dl>
 <p class="lbl">Copy (use exactly)</p><ul><li>Same copy as the carousel</li></ul><p class="note">Confirm with Aysha: one motion for the main flyer, or one per night (7).</p></section><h2 id="brunch">4 · The Spirit of Brunch series</h2><section class="job"><div class="head"><h3>6 flyers, one per Friday</h3><span class="st drft">Draft ready</span></div><dl><dt>Format</dt><dd>Post 1080 × 1350</dd><dt>Visual</dt><dd>Vintage ink drawing with flat colour on warm beige, white card, black serif type (client reference). Same style across every January piece. One drawing per theme.</dd></dl><p class="lbl">Copy on every flyer (use exactly)</p><ul><li>Six Spirits. Six Fridays. One Extraordinary Journey.</li><li>Unlimited BBQ &amp; Selected Drinks BD25 · 1pm - 5pm</li><li>Mixology Sessions: Shake, Stir &amp; Master the Art of Cocktails.</li><li>Karaoke Live: Hosted by Anna · Powered by DJ Bill</li><li>Book your table +973 3816 8783 (client to confirm)</li></ul><div class="scroll"><table><thead><tr><th>Friday</th><th>Theme</th><th>Spirit</th><th>Target</th></tr></thead><tbody><tr><td>1 January</td><td>White Out Brunch</td><td>Vodka</td><td>Tue 29 Dec</td></tr><tr><td>8 January</td><td>Highland Gathering</td><td>Scottish Whisky</td><td>Mon 4 Jan</td></tr><tr><td>15 January</td><td>Rum &amp; Rhythm</td><td>Rum</td><td>Mon 11 Jan</td></tr><tr><td>22 January</td><td>The Irish Social</td><td>Irish Whiskey</td><td>Mon 18 Jan</td></tr><tr><td>29 January</td><td>The Grand Reserve</td><td>Brandy</td><td>Mon 25 Jan</td></tr><tr><td>5 February</td><td>Pisco Fiesta</td><td>Pisco</td><td>Mon 1 Feb</td></tr></tbody></table></div><div class="strip"><figure><img src="art/brunch-1.jpg" alt="White Out Brunch" loading="lazy"><figcaption>White Out Brunch</figcaption></figure><figure><img src="art/brunch-2.jpg" alt="Highland Gathering" loading="lazy"><figcaption>Highland Gathering</figcaption></figure><figure><img src="art/brunch-3.jpg" alt="Rum &amp; Rhythm" loading="lazy"><figcaption>Rum &amp; Rhythm</figcaption></figure><figure><img src="art/brunch-4.jpg" alt="The Irish Social" loading="lazy"><figcaption>The Irish Social</figcaption></figure><figure><img src="art/brunch-5.jpg" alt="The Grand Reserve" loading="lazy"><figcaption>The Grand Reserve</figcaption></figure><figure><img src="art/brunch-6.jpg" alt="Pisco Fiesta" loading="lazy"><figcaption>Pisco Fiesta</figcaption></figure></div></section>
-</div></body></html>
+</div><div id="lb" role="dialog" aria-label="Flyer preview"><span class="hint">Tap the image to zoom</span><button class="x" type="button">Close ✕</button><img alt=""></div>
+<script>
+(function(){
+var lb=document.getElementById('lb'),im=lb.querySelector('img');
+document.addEventListener('click',function(e){
+ var t=e.target;
+ if(t.tagName==='IMG'&&!lb.contains(t)&&t.closest('.ar,.strip,.arts,.prev,figure,.card')){im.src=t.currentSrc||t.src;im.alt=t.alt;lb.classList.remove('big');lb.classList.add('on');document.body.style.overflow='hidden';}
+});
+im.addEventListener('click',function(e){e.stopPropagation();lb.classList.toggle('big');});
+function close(){lb.classList.remove('on','big');document.body.style.overflow='';}
+lb.querySelector('.x').addEventListener('click',close);
+lb.addEventListener('click',function(e){if(e.target===lb)close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script></body></html>
