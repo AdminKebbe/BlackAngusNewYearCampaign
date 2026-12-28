@@ -34,6 +34,14 @@ td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
 .sw{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);padding:14px 16px}
 .sw h3{margin:0 0 6px;font-size:17px}.sw p{margin:0 0 6px;font-size:13.5px}
 .need{list-style:none;padding:0}.need li{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);padding:10px 14px;margin:0 0 6px;color:var(--ink)}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin:10px 0}
+.pg{background:var(--card);border:1px solid var(--line);padding:12px 14px}.pg h3{margin:0 0 6px;font-size:17px}
+.pick{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line);cursor:pointer;color:var(--ink)}.pick:last-child{border-bottom:0}
+.pick input{width:18px;height:18px;margin-top:2px;accent-color:var(--acc);flex:none}
+.count{position:sticky;top:0;z-index:5;display:flex;gap:10px;flex-wrap:wrap;background:var(--bg);padding:8px 0}
+.count span{font:600 13px Inter,sans-serif;padding:6px 12px;background:var(--card);border:1px solid var(--line)}.count span.over{background:#f6d8cf;border-color:var(--acc);color:var(--acc)}
+.send{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:8px 0}.send button{font:600 14px Inter,sans-serif;padding:10px 18px;background:var(--ink);color:#f6efe2;border:0;cursor:pointer}
+#msg{font-size:13px;color:var(--muted)}#out{width:100%;font:13px/1.5 Inter,sans-serif;padding:10px;border:1px solid var(--line);background:var(--card);display:none}
 footer{margin-top:40px;font:600 12px Inter,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
 @media (max-width:600px){h2{font-size:22px}.arts{grid-template-columns:1fr 1fr;gap:8px}.ar h3{font-size:15px}nav{flex-wrap:nowrap;overflow-x:auto;margin:16px -20px 0;padding:0 20px 6px}nav a{flex:none}}
 </style></head><body>
@@ -44,7 +52,7 @@ footer{margin-top:40px;font:600 12px Inter,sans-serif;letter-spacing:2px;text-tr
 <small>Black Angus Amwaj · 1 January – February 2027 · prepared by Kebbe Media</small>
 </div></header>
 <div class="wrap">
-<nav><a href="#overview">Overview</a><a href="#deliverables">Deliverables</a><a href="#themed">Themed Days</a><a href="#mixology">Become a Mixologist</a><a href="#cotw">Cocktail of the Week</a><a href="#brunch">The Spirit of Brunch</a><a href="#ramadan">Ramadan timing</a><a href="#needs">Needed</a></nav>
+<nav><a href="#overview">Overview</a><a href="#deliverables">Choose flyers</a><a href="#themed">Themed Days</a><a href="#mixology">Become a Mixologist</a><a href="#cotw">Cocktail of the Week</a><a href="#brunch">The Spirit of Brunch</a><a href="#ramadan">Ramadan timing</a><a href="#needs">Needed</a></nav>
 
 <h2 id="overview">Campaign overview</h2>
 <p><b>The Spirit of Brunch</b> is a six-week themed brunch series at Black Angus Amwaj. Each Friday focuses on a different spirit and draws inspiration from its culture, destination, flavours, colours and music. A collectible guest passport encourages repeat visits across the series.</p>
@@ -52,19 +60,12 @@ footer{margin-top:40px;font:600 12px Inter,sans-serif;letter-spacing:2px;text-tr
 <p><b>Every Friday, 1pm - 5pm:</b> Unlimited BBQ &amp; Selected Drinks BD25 · Mixology Sessions: Shake, Stir &amp; Master the Art of Cocktails · Karaoke Live hosted by Anna · Powered by DJ Bill.</p>
 <p><b>Cocktail of the Week</b> runs alongside, with one featured cocktail each week.</p>
 
-<h2 id="deliverables">Deliverables</h2>
-<p>Delivery dates are to be confirmed.</p>
-<div class="scroll"><table>
-<thead><tr><th>Piece</th><th>Format</th><th>Delivery</th></tr></thead><tbody>
-<tr><td>Become a Mixologist flyer</td><td>Post</td><td>To be confirmed</td></tr>
-<tr><td>Become a Mixologist video</td><td>Reel</td><td>To be confirmed</td></tr>
-<tr><td>Cocktail of the Week carousel (7 slides)</td><td>Carousel</td><td>To be confirmed</td></tr>
-<tr><td>Cocktail of the Week main flyer (all drinks)</td><td>Post</td><td>To be confirmed</td></tr>
-<tr><td>Themed Days carousel (8 slides)</td><td>Carousel</td><td>To be confirmed</td></tr>
-<tr><td>Themed Days main flyer (weekly schedule)</td><td>Post</td><td>To be confirmed</td></tr>
-<tr><td>Themed Days motion</td><td>Reel</td><td>To be confirmed</td></tr>
-<tr><td>The Spirit of Brunch flyers (6)</td><td>Post</td><td>To be confirmed</td></tr>
-</tbody></table></div>
+<h2 id="deliverables">Choose your January flyers</h2>
+<p>The monthly package includes <b>4 flyers</b> and <b>2 videos</b>. Tick the ones you would like; anything beyond the package can be quoted separately. Delivery dates are to be confirmed.</p>
+<div class="count" id="count"><span id="cf">0 / 4 flyers</span><span id="cv">0 / 2 videos</span></div>
+<div class="picks"><div class="pg"><h3>Themed Days</h3><label class="pick"><input type="checkbox" data-k="f" value="Themed Days main flyer (all seven nights)"><span>Themed Days main flyer (all seven nights)</span></label><label class="pick"><input type="checkbox" data-k="f" value="Ladies Night · Sunday"><span>Ladies Night · Sunday</span></label><label class="pick"><input type="checkbox" data-k="f" value="Blue&#x27;s Night · Monday"><span>Blue&#x27;s Night · Monday</span></label><label class="pick"><input type="checkbox" data-k="f" value="The Girl&#x27;s Club · Tuesday"><span>The Girl&#x27;s Club · Tuesday</span></label><label class="pick"><input type="checkbox" data-k="f" value="Wing&#x27;s Night · Wednesday"><span>Wing&#x27;s Night · Wednesday</span></label><label class="pick"><input type="checkbox" data-k="f" value="Sunset Social · Thursday"><span>Sunset Social · Thursday</span></label><label class="pick"><input type="checkbox" data-k="f" value="The Spirit of Brunch · Friday"><span>The Spirit of Brunch · Friday</span></label><label class="pick"><input type="checkbox" data-k="f" value="Saturday Family Social · Saturday"><span>Saturday Family Social · Saturday</span></label></div><div class="pg"><h3>The Spirit of Brunch</h3><label class="pick"><input type="checkbox" data-k="f" value="White Out Brunch · 1 January"><span>White Out Brunch · 1 January</span></label><label class="pick"><input type="checkbox" data-k="f" value="Highland Gathering · 8 January"><span>Highland Gathering · 8 January</span></label><label class="pick"><input type="checkbox" data-k="f" value="Rum &amp; Rhythm · 15 January"><span>Rum &amp; Rhythm · 15 January</span></label><label class="pick"><input type="checkbox" data-k="f" value="The Irish Social · 22 January"><span>The Irish Social · 22 January</span></label><label class="pick"><input type="checkbox" data-k="f" value="The Grand Reserve · 29 January"><span>The Grand Reserve · 29 January</span></label><label class="pick"><input type="checkbox" data-k="f" value="Pisco Fiesta · 5 February"><span>Pisco Fiesta · 5 February</span></label></div><div class="pg"><h3>Cocktail of the Week</h3><label class="pick"><input type="checkbox" data-k="f" value="Cocktail of the Week main flyer (all drinks)"><span>Cocktail of the Week main flyer (all drinks)</span></label><label class="pick"><input type="checkbox" data-k="f" value="Bloody Mary · 1 - 7 Jan"><span>Bloody Mary · 1 - 7 Jan</span></label><label class="pick"><input type="checkbox" data-k="f" value="Hot Toddy · 8 - 14 Jan"><span>Hot Toddy · 8 - 14 Jan</span></label><label class="pick"><input type="checkbox" data-k="f" value="Hot Buttered Rum · 15 - 21 Jan"><span>Hot Buttered Rum · 15 - 21 Jan</span></label><label class="pick"><input type="checkbox" data-k="f" value="Irish Coffee · 22 - 28 Jan"><span>Irish Coffee · 22 - 28 Jan</span></label><label class="pick"><input type="checkbox" data-k="f" value="Brandy Alexander · 29 Jan - 4 Feb"><span>Brandy Alexander · 29 Jan - 4 Feb</span></label><label class="pick"><input type="checkbox" data-k="f" value="Pisco Sour · 5 - 9 Feb"><span>Pisco Sour · 5 - 9 Feb</span></label></div><div class="pg"><h3>Become a Mixologist</h3><label class="pick"><input type="checkbox" data-k="f" value="Become a Mixologist flyer"><span>Become a Mixologist flyer</span></label></div><div class="pg"><h3>Videos</h3><label class="pick"><input type="checkbox" data-k="v" value="Become a Mixologist video"><span>Become a Mixologist video</span></label><label class="pick"><input type="checkbox" data-k="v" value="Themed Days motion"><span>Themed Days motion</span></label></div></div>
+<div class="send"><button type="button" id="copy">Copy my selection</button><span id="msg"></span></div>
+<textarea id="out" readonly rows="6" aria-label="Your selection"></textarea>
 
 <h2 id="themed">Themed Days</h2>
 <h3>Main flyer · weekly schedule</h3>
@@ -115,4 +116,23 @@ footer{margin-top:40px;font:600 12px Inter,sans-serif;letter-spacing:2px;text-tr
 <li>Decision on ending Cocktail of the Week on 7 February</li>
 </ul>
 <footer>Kebbe Media · Black Angus Amwaj January campaign</footer>
-</div></body></html>
+</div><script>
+(function(){
+var bx=[].slice.call(document.querySelectorAll('.pick input'));
+function upd(){
+ var f=bx.filter(function(b){return b.checked&&b.dataset.k==='f'}).length, v=bx.filter(function(b){return b.checked&&b.dataset.k==='v'}).length;
+ var cf=document.getElementById('cf'), cv=document.getElementById('cv');
+ cf.textContent=f+' / 4 flyers'+(f>4?' \u00b7 '+(f-4)+' extra':''); cv.textContent=v+' / 2 videos'+(v>2?' \u00b7 '+(v-2)+' extra':'');
+ cf.className=f>4?'over':''; cv.className=v>2?'over':'';
+}
+bx.forEach(function(b){b.addEventListener('change',upd)});
+document.getElementById('copy').addEventListener('click',function(){
+ var sel=bx.filter(function(b){return b.checked});
+ var t='Black Angus Amwaj January selection:\n'+(sel.length?sel.map(function(b){return '- '+b.value}).join('\n'):'(nothing ticked)');
+ var o=document.getElementById('out'); o.value=t; o.style.display='block';
+ var m=document.getElementById('msg');
+ try{navigator.clipboard.writeText(t).then(function(){m.textContent='Copied. Paste it in WhatsApp or email to Kebbe Media.'},function(){o.select();m.textContent='Select the text below and copy it.'});}catch(e){o.select();m.textContent='Select the text below and copy it.'}
+});
+upd();
+})();
+</script></body></html>
