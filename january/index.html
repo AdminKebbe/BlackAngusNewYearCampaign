@@ -67,6 +67,12 @@ img.zoomable,.ar img,.strip img{cursor:zoom-in}
 #lb .x{position:fixed;top:10px;right:12px;background:#fff;color:#222;border:0;border-radius:20px;padding:8px 14px;font:600 14px Inter,sans-serif;cursor:pointer}
 #lb .hint{position:fixed;top:14px;left:14px;color:#eee;font:13px Inter,sans-serif}
 @media (max-width:600px){.arts{grid-template-columns:1fr!important}}
+.mixrow{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:16px;align-items:start;margin:10px 0}
+.capbox{background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.capbox h3{margin:0 0 8px;font-size:17px}
+.capbox pre{white-space:pre-wrap;font:15px/1.6 Inter,sans-serif;margin:0 0 12px;color:var(--ink)}
+.copycap{background:var(--ink);color:#fff;border:0;padding:8px 14px;font:600 14px Inter,sans-serif;cursor:pointer}
+@media (max-width:700px){.mixrow{grid-template-columns:1fr}}
 </style></head><body>
 <header class="hero"><div class="in">
 <img src="art/logo.png" alt="Black Angus Steak House Amwaj">
@@ -108,7 +114,14 @@ img.zoomable,.ar img,.strip img{cursor:zoom-in}
 
 <h2 id="mixology">1 · Become a Mixologist</h2>
 <p>Flyer 1: redesigned to match the Themed Days flyers.</p>
-<div class="arts one"><div class="ar"><img src="art/mixologist-jan.jpg" alt="Become a Mixologist flyer" loading="lazy"><div><h3>Flyer 1 · Become a Mixologist</h3><p>Every Friday · 1 - 3pm</p><p><span class="st inc">Ready</span></p></div></div></div>
+<div class="mixrow"><div class="ar"><img src="art/mixologist-jan.jpg" alt="Become a Mixologist flyer" loading="lazy"><div><h3>Flyer 1 · Become a Mixologist</h3><p>Every Friday · 1 - 3pm</p><p><span class="st inc">Ready</span></p></div></div><div class="capbox"><h3>Caption</h3><pre id="capMix">Shake, stir and sip 🍸
+Become a Mixologist at Black Angus and learn the art of making cocktails.
+
+📅 Every Friday | 1 - 3PM
+💰 BD15 per person
+📞 Book your table: +973 3816 8783
+
+#BlackAngusBahrain #BecomeAMixologist #Mixology #Amwaj #Bahrain</pre><button type="button" class="copycap" data-t="capMix">Copy caption</button></div></div>
 
 <h2 id="themed">2 · Themed Days</h2>
 <p>Flyer 2: the programme flyer. Flyers 3 – 9: one flyer for each night.</p>
@@ -131,4 +144,4 @@ lb.querySelector('.x').addEventListener('click',close);
 lb.addEventListener('click',function(e){if(e.target===lb)close();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 })();
-</script></body></html>
+</script><script>document.querySelectorAll('.copycap').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.t).textContent;try{navigator.clipboard.writeText(t).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy caption'},1500)})}catch(e){}})});</script></body></html>
